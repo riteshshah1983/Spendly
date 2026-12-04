@@ -15,7 +15,6 @@
       --bg-secondary: #FFFFFF;
       --bg-tertiary: #E5E5EA;
       --bg-glass: rgba(242, 242, 247, 0.82);
-      --bg-card-glass: rgba(255, 255, 255, 0.92);
       --text-primary: #000000;
       --text-secondary: #6E6E73;
       --text-tertiary: #8E8E93;
@@ -26,7 +25,6 @@
       --orange: #FF9500;
       --purple: #AF52DE;
       --teal: #5AC8FA;
-      --indigo: #5856D6;
       --pink: #FF2D55;
       --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
       --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
@@ -39,7 +37,6 @@
       --bg-secondary: #1C1C1E;
       --bg-tertiary: #2C2C2E;
       --bg-glass: rgba(28, 28, 30, 0.84);
-      --bg-card-glass: rgba(28, 28, 30, 0.95);
       --text-primary: #FFFFFF;
       --text-secondary: #98989D;
       --text-tertiary: #636366;
@@ -50,7 +47,6 @@
       --orange: #FF9F0A;
       --purple: #BF5AF2;
       --teal: #64D2FF;
-      --indigo: #5E5CE6;
       --pink: #FF375F;
       --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
       --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
@@ -79,7 +75,6 @@
       overflow: hidden;
     }
 
-    /* Desktop iPhone Frame Wrapper */
     @media (min-width: 520px) {
       body {
         display: flex;
@@ -128,9 +123,8 @@
       pointer-events: none;
     }
 
-    /* Header */
     header {
-      padding: calc(var(--safe-top) + 12px) 20px 12px;
+      padding: calc(var(--safe-top) + 12px) 16px 12px;
       background: var(--bg-glass);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -150,13 +144,13 @@
 
     .header-title-group h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 700;
       letter-spacing: -0.6px;
     }
 
     .header-subtitle {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 500;
       color: var(--text-secondary);
       margin-top: 2px;
@@ -165,7 +159,7 @@
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .pill-btn {
@@ -173,8 +167,8 @@
       border: 0.5px solid var(--separator);
       color: var(--text-primary);
       border-radius: 20px;
-      padding: 6px 12px;
-      font-size: 13px;
+      padding: 6px 10px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       display: flex;
@@ -184,12 +178,17 @@
       transition: transform 0.12s ease, opacity 0.15s ease;
     }
 
+    .pill-btn.download-pill {
+      background: var(--blue);
+      color: #FFFFFF;
+      border: none;
+    }
+
     .pill-btn:active {
       transform: scale(0.94);
       opacity: 0.8;
     }
 
-    /* Main Scrollable Content */
     main {
       flex: 1;
       overflow-y: auto;
@@ -215,7 +214,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Cards */
     .ios-card {
       background: var(--bg-secondary);
       border-radius: 20px;
@@ -224,7 +222,6 @@
       box-shadow: var(--shadow-sm);
     }
 
-    /* Balance Hero Card */
     .balance-card {
       background: linear-gradient(145deg, #1c1c1e 0%, #2c2c32 100%);
       color: #FFFFFF;
@@ -309,7 +306,6 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Budget Progress inside Hero */
     .budget-meter {
       background: rgba(255, 255, 255, 0.08);
       border-radius: 12px;
@@ -339,7 +335,6 @@
       transition: width 0.35s ease, background-color 0.35s ease;
     }
 
-    /* Quick Action Buttons */
     .quick-actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -376,7 +371,6 @@
       color: var(--green);
     }
 
-    /* Section Headings */
     .section-header {
       display: flex;
       justify-content: space-between;
@@ -401,7 +395,6 @@
       padding: 4px;
     }
 
-    /* Donut Chart Card */
     .donut-wrapper {
       display: flex;
       align-items: center;
@@ -475,7 +468,6 @@
       border-radius: 50%;
     }
 
-    /* Filter Chips */
     .filter-row {
       display: flex;
       gap: 8px;
@@ -506,7 +498,6 @@
       color: var(--bg-secondary);
     }
 
-    /* Transaction List (iOS Inset Grouped Style) */
     .tx-list {
       background: var(--bg-secondary);
       border-radius: 20px;
@@ -596,7 +587,6 @@
       font-size: 14px;
     }
 
-    /* Insights Tab */
     .segmented-control {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -685,7 +675,6 @@
       font-weight: 500;
     }
 
-    /* Budgets Tab */
     .budget-row {
       margin-bottom: 16px;
     }
@@ -733,6 +722,37 @@
       transition: width 0.3s ease;
     }
 
+    .backup-status-card {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .backup-status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .backup-badge {
+      background: rgba(52, 199, 89, 0.16);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 99px;
+    }
+
+    .backup-meta {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+      margin: 0;
+    }
+
     .utility-btn {
       width: 100%;
       background: var(--bg-secondary);
@@ -745,13 +765,21 @@
       margin-bottom: 10px;
       cursor: pointer;
       box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .utility-btn.primary {
+      background: var(--blue);
+      color: #FFFFFF;
     }
 
     .utility-btn.danger {
       color: var(--red);
     }
 
-    /* Bottom Tab Bar */
     nav.tab-bar {
       position: absolute;
       bottom: 0;
@@ -813,7 +841,6 @@
       transform: scale(0.92);
     }
 
-    /* iOS Bottom Sheet Modal */
     .sheet-backdrop {
       position: absolute;
       inset: 0;
@@ -882,7 +909,6 @@
       cursor: pointer;
     }
 
-    /* Amount Display in Sheet */
     .amount-display {
       text-align: center;
       padding: 10px 0 14px;
@@ -898,7 +924,6 @@
       margin-right: 4px;
     }
 
-    /* Category Grid */
     .cat-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -930,7 +955,6 @@
       font-size: 20px;
     }
 
-    /* Inputs Row */
     .input-group {
       display: grid;
       grid-template-columns: 1.4fr 1fr;
@@ -950,7 +974,6 @@
       outline: none;
     }
 
-    /* Custom iOS Numeric Keypad */
     .keypad {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -990,25 +1013,50 @@
     .save-tx-btn:active {
       opacity: 0.85;
     }
+
+    /* Toast Notification */
+    .toast {
+      position: absolute;
+      top: calc(var(--safe-top) + 64px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      background: rgba(28, 28, 30, 0.94);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 200;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
   </style>
 </head>
 <body>
   <div id="app-shell">
     <div id="dynamic-island"></div>
+    <div id="toast" class="toast">Backup Saved</div>
 
-    <!-- Top Navigation Bar -->
     <header>
       <div class="header-title-group">
         <h1 id="page-title">Spendly</h1>
         <div class="header-subtitle" id="current-month-label">December 2026</div>
       </div>
       <div class="header-actions">
+        <button class="pill-btn download-pill" onclick="downloadBackupNow()" title="Download & Backup">↓ Backup</button>
         <button class="pill-btn" id="currency-toggle" title="Switch Currency">₹ INR</button>
         <button class="pill-btn" id="theme-toggle" title="Toggle Dark Mode">🌙</button>
       </div>
     </header>
 
-    <!-- Main Content -->
     <main>
       <!-- TAB 1: OVERVIEW -->
       <section id="tab-overview" class="tab-view active">
@@ -1052,7 +1100,6 @@
           <button class="action-btn income" onclick="openSheet('income')">+ Add Income</button>
         </div>
 
-        <!-- Category Donut Breakdown -->
         <div class="ios-card">
           <div class="section-header" style="margin: 0 0 12px;">
             <h2>Spending Breakdown</h2>
@@ -1070,7 +1117,6 @@
           </div>
         </div>
 
-        <!-- Recent Transactions -->
         <div class="section-header">
           <h2>Recent Transactions</h2>
           <button id="clear-filter-btn" style="display:none;" onclick="resetCategoryFilter()">Reset Filter</button>
@@ -1113,8 +1159,22 @@
         </div>
       </section>
 
-      <!-- TAB 3: BUDGETS & DATA -->
+      <!-- TAB 3: BUDGETS & BACKUP -->
       <section id="tab-budgets" class="tab-view">
+        <div class="backup-status-card">
+          <div class="backup-status-row">
+            <strong style="font-size:15px;">Daily End-of-Day Auto Backup</strong>
+            <span class="backup-badge" id="auto-backup-badge">ACTIVE</span>
+          </div>
+          <p class="backup-meta" id="last-backup-text">
+            Automatically backs up daily at 11:55 PM &amp; on daily launch.
+          </p>
+        </div>
+
+        <button class="utility-btn primary" onclick="downloadBackupNow()">↓ Download &amp; Save Backup File</button>
+        <button class="utility-btn" onclick="triggerRestore()">↑ Restore from Backup File</button>
+        <input type="file" id="restore-file-input" accept=".json,application/json" style="display:none;" onchange="handleRestoreFile(event)" />
+
         <div class="ios-card">
           <div class="section-header" style="margin: 0 0 14px;">
             <h2>Category Budgets</h2>
@@ -1123,12 +1183,11 @@
           <div id="budget-list"></div>
         </div>
 
-        <button class="utility-btn" onclick="exportCSV()">Export Transactions (CSV)</button>
+        <button class="utility-btn" onclick="exportCSV()">Export Spreadsheet (CSV)</button>
         <button class="utility-btn danger" onclick="resetDemoData()">Reset to Sample Data</button>
       </section>
     </main>
 
-    <!-- Bottom Tab Bar -->
     <nav class="tab-bar">
       <button class="tab-item active" data-tab="overview" onclick="switchTab('overview', this)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1160,7 +1219,6 @@
       </button>
     </nav>
 
-    <!-- Add Transaction Bottom Sheet -->
     <div class="sheet-backdrop" id="sheet-backdrop" onclick="closeSheet()"></div>
     <div class="bottom-sheet" id="tx-sheet">
       <div class="sheet-handle"></div>
@@ -1243,7 +1301,10 @@
     function todayISO(offsetDays = 0) {
       const d = new Date();
       d.setDate(d.getDate() + offsetDays);
-      return d.toISOString().split("T")[0];
+      const year = d.getFullYear();
+      const month = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
     }
 
     const SAMPLE_TX = [
@@ -1267,11 +1328,151 @@
       amountBuffer: "0"
     };
 
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function buildBackupPayload() {
+      return {
+        app: "Spendly",
+        version: 2,
+        exportedAt: new Date().toISOString(),
+        transactions: state.transactions,
+        budgets: state.budgets,
+        currencyIdx: state.currencyIdx,
+        dark: state.dark
+      };
+    }
+
     function saveState() {
       localStorage.setItem("spendly_tx", JSON.stringify(state.transactions));
       localStorage.setItem("spendly_budgets", JSON.stringify(state.budgets));
       localStorage.setItem("spendly_curr", state.currencyIdx.toString());
       localStorage.setItem("spendly_dark", state.dark.toString());
+      // Always keep a rolling mirror backup in localStorage
+      localStorage.setItem("spendly_mirror_backup", JSON.stringify(buildBackupPayload()));
+    }
+
+    /* Automatic End-of-Day Backup Engine */
+    function runDailyAutoBackup(isManualTrigger = false) {
+      const todayKey = todayISO(0);
+      const now = new Date();
+      const timeLabel = now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      const payload = buildBackupPayload();
+
+      // Store up to 7 days of rolling daily snapshots locally
+      const history = JSON.parse(localStorage.getItem("spendly_daily_snapshots") || "{}");
+      history[todayKey] = payload;
+      const keys = Object.keys(history).sort().slice(-7);
+      const trimmed = {};
+      keys.forEach(k => trimmed[k] = history[k]);
+
+      localStorage.setItem("spendly_daily_snapshots", JSON.stringify(trimmed));
+      localStorage.setItem("spendly_last_autobackup_date", todayKey);
+      localStorage.setItem("spendly_last_autobackup_time", `${todayKey} at ${timeLabel}`);
+
+      updateBackupStatusUI();
+      if (!isManualTrigger) {
+        showToast(`Daily auto-backup saved (${timeLabel})`);
+      }
+    }
+
+    function checkEndOfDaySchedule() {
+      const now = new Date();
+      const todayKey = todayISO(0);
+      const lastDate = localStorage.getItem("spendly_last_autobackup_date");
+
+      // Trigger if it's past 11:55 PM today and hasn't backed up today, OR if a new day has started since last backup
+      const isEndOfDay = now.getHours() === 23 && now.getMinutes() >= 55;
+      if (lastDate !== todayKey && (isEndOfDay || !lastDate || lastDate < todayKey)) {
+        runDailyAutoBackup(false);
+      }
+    }
+
+    function updateBackupStatusUI() {
+      const lastTime = localStorage.getItem("spendly_last_autobackup_time");
+      const el = document.getElementById("last-backup-text");
+      if (el) {
+        el.textContent = lastTime
+          ? `Last daily backup: ${lastTime}. Auto-runs every day at 11:55 PM & on daily launch.`
+          : "Auto-runs every day at 11:55 PM & on daily launch.";
+      }
+    }
+
+    /* Download & Save Backup File (iOS Share Sheet + Browser Download Fallback) */
+    async function downloadBackupNow() {
+      saveState();
+      runDailyAutoBackup(true);
+
+      const payload = buildBackupPayload();
+      const jsonStr = JSON.stringify(payload, null, 2);
+      const fileName = `spendly-backup-${todayISO(0)}.json`;
+      const blob = new Blob([jsonStr], { type: "application/json" });
+
+      // Use native iOS Share Sheet when available (works cleanly in iPhone Home Screen standalone mode)
+      if (navigator.canShare && navigator.share) {
+        try {
+          const file = new File([blob], fileName, { type: "application/json" });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: "Spendly Daily Backup"
+            });
+            showToast("Backup exported & saved");
+            return;
+          }
+        } catch (err) {
+          if (err.name === "AbortError") return;
+        }
+      }
+
+      // Standard download fallback
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Backup file downloaded");
+    }
+
+    function triggerRestore() {
+      document.getElementById("restore-file-input").click();
+    }
+
+    function handleRestoreFile(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (!Array.isArray(data.transactions)) {
+            alert("Invalid Spendly backup file.");
+            return;
+          }
+          if (confirm(`Restore ${data.transactions.length} transactions from backup? This will replace current entries.`)) {
+            state.transactions = data.transactions;
+            if (data.budgets) state.budgets = data.budgets;
+            if (typeof data.currencyIdx === "number") state.currencyIdx = data.currencyIdx;
+            if (typeof data.dark === "boolean") state.dark = data.dark;
+            saveState();
+            applyTheme();
+            renderAll();
+            showToast("Backup restored successfully");
+          }
+        } catch (err) {
+          alert("Could not read backup file. Please choose a valid .json backup.");
+        }
+        event.target.value = "";
+      };
+      reader.readAsText(file);
     }
 
     function fmt(num) {
@@ -1283,7 +1484,6 @@
       return CATEGORIES.find(c => c.id === id) || CATEGORIES[0];
     }
 
-    /* Theme & Currency */
     function applyTheme() {
       document.body.classList.toggle("dark", state.dark);
       document.getElementById("theme-toggle").textContent = state.dark ? "☀️" : "🌙";
@@ -1305,7 +1505,6 @@
       renderAll();
     });
 
-    /* Navigation Tabs */
     function switchTab(tabName, btn) {
       document.querySelectorAll(".tab-view").forEach(el => el.classList.remove("active"));
       document.getElementById(`tab-${tabName}`).classList.add("active");
@@ -1317,7 +1516,6 @@
       renderAll();
     }
 
-    /* Render Overview */
     function renderOverview() {
       const income = state.transactions.filter(t => t.type === "income").reduce((a, b) => a + b.amount, 0);
       const expense = state.transactions.filter(t => t.type === "expense").reduce((a, b) => a + b.amount, 0);
@@ -1340,7 +1538,6 @@
       renderTransactions();
     }
 
-    /* Interactive SVG Donut Chart */
     function renderDonut(totalExpense) {
       const svg = document.getElementById("donut-svg");
       const legend = document.getElementById("donut-legend");
@@ -1472,7 +1669,6 @@
       }
     }
 
-    /* Insights Tab */
     function setInsightRange(range) {
       state.insightRange = range;
       document.getElementById("seg-month").classList.toggle("active", range === "month");
@@ -1494,7 +1690,6 @@
       document.getElementById("stat-top-cat").textContent =
         sortedCats.length ? `${getCat(sortedCats[0][0]).emoji} ${getCat(sortedCats[0][0]).name}` : "—";
 
-      // 7-day bar chart
       const chart = document.getElementById("bar-chart");
       const days = [];
       for (let i = 6; i >= 0; i--) {
@@ -1536,8 +1731,8 @@
       }
     }
 
-    /* Budgets Tab */
     function renderBudgets() {
+      updateBackupStatusUI();
       const container = document.getElementById("budget-list");
       const spendByCat = {};
       state.transactions.filter(t => t.type === "expense").forEach(t => {
@@ -1579,7 +1774,6 @@
       }
     }
 
-    /* Bottom Sheet & Keypad */
     function openSheet(type = "expense") {
       state.amountBuffer = "0";
       document.getElementById("tx-note").value = "";
@@ -1664,19 +1858,34 @@
       renderAll();
     }
 
-    /* CSV Export & Reset */
-    function exportCSV() {
+    async function exportCSV() {
       const header = "Date,Type,Category,Note,Method,Amount\n";
       const rows = state.transactions.map(t =>
         `${t.date},${t.type},${getCat(t.category).name},"${(t.note || "").replace(/"/g, '""')}",${t.method},${t.amount}`
       ).join("\n");
 
+      const fileName = `spendly-expenses-${todayISO(0)}.csv`;
       const blob = new Blob([header + rows], { type: "text/csv;charset=utf-8;" });
+
+      if (navigator.canShare && navigator.share) {
+        try {
+          const file = new File([blob], fileName, { type: "text/csv" });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title: "Spendly CSV Export" });
+            return;
+          }
+        } catch (err) {
+          if (err.name === "AbortError") return;
+        }
+      }
+
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `spendly-expenses-${todayISO(0)}.csv`;
+      a.download = fileName;
+      document.body.appendChild(a);
       a.click();
+      document.body.removeChild(a);
       URL.revokeObjectURL(url);
     }
 
@@ -1699,6 +1908,8 @@
 
     applyTheme();
     renderAll();
+    checkEndOfDaySchedule();
+    setInterval(checkEndOfDaySchedule, 60000);
   </script>
 </body>
 </html>
